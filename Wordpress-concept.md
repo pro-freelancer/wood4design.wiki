@@ -15,3 +15,12 @@ The page content type is a home page that have all banners as an added content t
 ## About us Content type in wood4design.
 The about us have a title, subtitle, icon, bigimage, list of images, and many paragraphs can be added.
 
+
+## More things to take into conciderations
+1-The slider should be automated in movement.
+2-Same thing goes for the content of the website.
+3-The main content should be added dynamically and animation behave automatically and manually at the same time.
+4- The gallery should be manually behaved.
+
+
+
